@@ -1,0 +1,6 @@
+*.ex5
+node_modules/
+out/
+.DS_Store
+video/node_modules/
+video/out/
